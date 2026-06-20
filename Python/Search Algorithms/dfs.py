@@ -1,3 +1,5 @@
+from graph import grafo
+
 def dfs(grafo, inicio, fin, visitados = None, orden = None):
   if visitados is None:
     visitados = set()

@@ -1,3 +1,4 @@
+from graph import grafo
 from collections import deque
 
 def bfs(grafo, inicio, fin): # inicio = "A"
